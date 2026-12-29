@@ -61,7 +61,7 @@ def build(codebook_path: Path) -> str:
           "> **Scope.** Metering is outside the scope of this study.",
           "> The `MeteringSystem` variable is not part of the instrument as we "
           "analyse it.\n",
-          "> **Fixed items.** In later waves, we do not",
+          "> **Fixed items.** In later surveys, we do not",
           "> renumber or reword an existing item code or response scale; new "
           "items append",
           "> with new codes. See `protocol/PROTOCOL.md`.\n",
@@ -107,7 +107,7 @@ def build(codebook_path: Path) -> str:
           "blank, so it",
           "  is unusable as a construct and we drop it at ingestion. Before we "
           "reinstate it in a",
-          "  future wave, we need to establish why it was "
+          "  future survey, we need to establish why it was "
           "not answered.",
           "- **`MeteringSystem`:** outside the scope of this study.\n"]
     return "\n".join(L)

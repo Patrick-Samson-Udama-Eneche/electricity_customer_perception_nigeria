@@ -6,7 +6,7 @@ and regenerate it after any change to the codebook.
 > **Scope.** Metering is outside the scope of this study.
 > The `MeteringSystem` variable is not part of the instrument as we analyse it.
 
-> **Fixed items.** In later waves, we do not
+> **Fixed items.** In later surveys, we do not
 > renumber or reword an existing item code or response scale; new items append
 > with new codes. See `protocol/PROTOCOL.md`.
 
@@ -221,5 +221,5 @@ Composite score `AnovaR` = mean of the 10 item responses.
 - **`S1`–`S10` (Support Instruments):** a ten-item block on policy support
   measures. 302 of 309 respondents (97.7%) left the entire block blank, so it
   is unusable as a construct and we drop it at ingestion. Before we reinstate it in a
-  future wave, we need to establish why it was not answered.
+  future survey, we need to establish why it was not answered.
 - **`MeteringSystem`:** outside the scope of this study.

@@ -69,7 +69,7 @@ DROP_REASONS = {
 }
 
 # Calendar year of data collection (fieldwork February 2026).
-WAVE = "2026"
+SURVEY_YEAR = "2026"
 
 # The first export of the same survey. The final source file was revised from it
 # by the data owner; build_dataset() lists every revised cell in the provenance
@@ -83,7 +83,7 @@ SUPERSEDED_EXPORT = "data_original.csv"
 # respondents are coded 7 - which that label contradicts. The scale is extended
 # rather than collapsed, so the 6- and 7-person households stay distinguishable.
 # NOTE: this changes a codebook definition the protocol lists as frozen
-# (protocol/PROTOCOL.md section 1). It is recorded in the wave log; later waves must
+# (protocol/PROTOCOL.md section 1). It is recorded in the survey log; later surveys must
 # use this extended scale, not the original.
 CODEBOOK_OVERRIDES = {
     "Persons": {
@@ -125,7 +125,7 @@ OVERRIDE_REASONS = {
                 "which is contradicted by the 7 respondents coded 7. Relabelled "
                 "6 = '6 Persons' and 7 = '7 or more Persons' so the scale covers "
                 "every code present. Changes a frozen codebook definition; "
-                "recorded in the wave log in protocol/PROTOCOL.md."),
+                "recorded in the survey log in protocol/PROTOCOL.md."),
     "Location": (
         "Neighbourhood 6 relabelled from 'Asata' to 'Emene'. Fieldwork was "
         "conducted in Emene; the source file carried the wrong neighbourhood "
@@ -283,12 +283,12 @@ def build_dataset(raw: Path, raw_codebook: Path | None):
     note("respondent_id", "added",
          "Sequential surrogate identifier generated from row order. Not "
          "derived from any respondent attribute and not linkable to any "
-         "individual; added so records can be referenced and linked across "
-         "annual waves.", len(df))
+         "individual; added so that individual records can be "
+         "referenced.", len(df))
 
-    df.insert(1, "wave", WAVE)
-    note("wave", "added",
-         f"Survey wave label: {WAVE}, the calendar year of data collection "
+    df.insert(1, "survey_year", SURVEY_YEAR)
+    note("survey_year", "added",
+         f"Survey year: {SURVEY_YEAR}, the calendar year of data collection "
          "(fieldwork February 2026).", len(df))
 
     for row in source_revisions(df_raw, Path(raw).parent / SUPERSEDED_EXPORT,

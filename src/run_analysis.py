@@ -42,9 +42,9 @@ protocol is defined against, and the one archived with each release:
 
     python src/run_analysis.py                       # uses data/data.csv
 
-If you have an SPSS .sav instead - a newly entered wave, for example - it is
-accepted too, provided it uses the same column names and codes as the first
-wave. It is converted to an ingestion CSV first, and that CSV is written next to
+If you have an SPSS .sav instead - a newly entered survey, for example - it is
+accepted too, provided it uses the same column names and codes as the 2026
+survey. It is converted to an ingestion CSV first, and that CSV is written next to
 the .sav so it can be inspected, committed and archived:
 
     python src/run_analysis.py --data data/raw/main_dataset_2026.sav

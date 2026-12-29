@@ -6,7 +6,7 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 
-# Local working documents. The published instrument and wave protocol are in
+# Local working documents. The published instrument and survey protocol are in
 # protocol/.
 docs/
 

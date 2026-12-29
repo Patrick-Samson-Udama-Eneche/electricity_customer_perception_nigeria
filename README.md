@@ -15,14 +15,15 @@ electricity, from the income and expenditure bands the survey recorded.
 
 Tariffs in Nigeria are reviewed regularly, but household responses to them are
 rarely measured on a regular basis. We designed this survey for annual
-repetition, so that changes in household responses can be estimated between
-waves and located by area and household type.
+repetition, so that changes in household responses can be estimated from year to
+year and located by area and household type.
 
 - **Comparability.** The item bank, response scale and demographic codes are
   fixed in [`protocol/PROTOCOL.md`](protocol/PROTOCOL.md). The protocol also sets
-  out how we will compare waves: a confidence interval on the difference between
-  waves, and a test of the year × predictor interaction. The repository holds one
-  wave so far, so these comparisons are not yet implemented in the code.
+  out how we will compare survey years: a confidence interval on the difference
+  between years, and a test of the year × predictor interaction. The repository
+  holds the 2026 survey only, so these comparisons are not yet implemented in the
+  code.
 - **Transferability.** The instrument and pipeline can be applied in another
   distribution company's franchise area by changing the sampling frame. The
   results reported here apply to the six surveyed neighbourhoods.
@@ -143,7 +144,7 @@ the neighbourhood-clustering models.
 file needed to reproduce the results.
 
 **SPSS `.sav` files.** The pipeline also accepts a `.sav` file with the same column
-names and codes as the first wave, and converts it to CSV first:
+names and codes as the 2026 survey, and converts it to CSV first:
 
 ```bash
 python src/run_analysis.py --data data/raw/main_dataset_2027.sav
@@ -159,7 +160,7 @@ table (`table0`) from the source file:
 python src/prepare_dataset.py --raw data/raw/main_dataset_final.sav
 ```
 
-If a wave contains missing or out-of-range values, the validation step reports the
+If a dataset contains missing or out-of-range values, the validation step reports the
 affected columns and cell counts (see below).
 
 ---
@@ -180,7 +181,7 @@ affected columns and cell counts (see below).
 | `notebooks/` | Annotated analysis that calls the same modules |
 | `results/tables/` | `table0`–`table25`: 30 CSV files plus 4 per-model `summary_*.txt` |
 | `results/figures/` | `fig1`–`fig8`, 400 dpi PNG and vector SVG |
-| `protocol/` | Frozen item bank, the instrument as administered, and the wave protocol |
+| `protocol/` | Frozen item bank, the instrument as administered, and the survey protocol |
 
 We keep the `.sav` for provenance. SPSS is not needed to reproduce the results.
 
@@ -213,8 +214,8 @@ and records every decision in `results/tables/table0_data_provenance.csv`:
   Support-Instrument block blank, so it cannot serve as a construct.
 - **10 layout columns dropped:** five empty SPSS section headers and five spacer
   columns.
-- **`respondent_id` and `wave` added:** `wave` is 2026, the year of data
-  collection.
+- **`respondent_id` and `survey_year` added:** `survey_year` is 2026, the year of
+  data collection.
 - **Revisions at source, listed column by column.** The final SPSS file was
   revised from the first export (`data/raw/data_original.csv`) before analysis:
   69 item cells that were blank and 34 that were coded 0 (15 in R5, 19 in R8) now
@@ -237,7 +238,7 @@ graded `BLOCKER` (must be fixed at source), `EXPECTED` (a documented correction
 applied in code) or `PLACEHOLDER`. If blockers remain, `--allow-incomplete` runs
 anyway and stamps the outputs `PROVISIONAL`.
 
-The 2026 wave has no blocking findings.
+The 2026 data have no blocking findings.
 
 ---
 
@@ -276,7 +277,7 @@ corrected item–total correlations and alpha-if-item-deleted for all 40 items
 internal consistency of their own scale: P2 (r = −.017, α .688 → .709 if deleted)
 and R1 (r = .050, α .625 → .648 if deleted). We remove neither, because
 deleting items to maximise α in one sample capitalises on chance and would
-reduce comparability with later waves. No item is reverse-scored. We treat
+reduce comparability with later surveys. No item is reverse-scored. We treat
 consumer satisfaction and perceived impact as reflective scales, and the behaviour
 and renewable-energy composites as formative indices. That classification is post
 hoc, and for a formative index α is descriptive only. The one sub-scale the
@@ -336,7 +337,7 @@ results.
   - Chukwuebuka C. Okafor ([ORCID 0000-0002-7753-4751](https://orcid.org/0000-0002-7753-4751)),
     Center for Excellence in Environmental Management and Green Energy (CEMAGE),
     University of Nigeria, 410001, Enugu, Nigeria
-- **Survey wave:** 2026 (fieldwork February 2026)
+- **Survey year:** 2026 (fieldwork February 2026)
 - **Repository:** <https://github.com/Patrick-Samson-Udama-Eneche/electricity_customer_perception_nigeria>
 
 The DOI is added here when the first release is archived on Zenodo. Until then, cite

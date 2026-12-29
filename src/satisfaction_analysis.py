@@ -93,11 +93,11 @@ VIF_THRESHOLD = 5.0
 #   C10 = 13   -> 3   impossible on a 1-5 Likert item (1 cell)
 #   R5  = 0    -> 3   below the Likert floor
 #   R8  = 0    -> 3   below the Likert floor
-#       These two rules change no cell in the wave-1 data. The zero codes (15 in
+#       These two rules change no cell in the 2026 data. The zero codes (15 in
 #       R5, 19 in R8) occur in the first export, data/raw/data_original.csv. The
 #       final source file, data/raw/main_dataset_final.sav, carries a recorded
 #       1-5 response in every one of those cells, and the provenance table lists
-#       them as revised at source. The rules stay as a guard for later waves.
+#       them as revised at source. The rules stay as a guard for later surveys.
 #   HomeRental = 6 -> 3 ("Others")
 #       Row 50 was coded 6, which is not a defined category (1 = Own, 2 = Rent,
 #       3 = Others). Confirmed as an "Others" response. Left uncorrected it forms
@@ -254,9 +254,10 @@ def validate_data(df: pd.DataFrame, meta: Meta = None, strict: bool = True):
             "clean_data() recomputes every composite from its items - but the "
             "source file itself is inconsistent.", n_off)
 
-    if "wave" in df.columns and df["wave"].astype(str).str.contains("<<").any():
+    if ("survey_year" in df.columns
+            and df["survey_year"].astype(str).str.contains("<<").any()):
         add("PLACEHOLDER", "unresolved placeholder",
-            "wave column still holds <<WAVE_YEAR>>; replace with the calendar "
+            "survey_year still holds <<SURVEY_YEAR>>; replace with the calendar "
             "year of data collection before release.", len(df))
 
     report = pd.DataFrame(findings, columns=["severity", "check", "detail",
@@ -283,7 +284,7 @@ def clean_data(df: pd.DataFrame) -> pd.DataFrame:
     Corrections (all confirmed correct value = 3):
       * C10 == 13 -> 3         (impossible on a 1-5 Likert item, 1 cell)
       * HomeRental == 6 -> 3   (undefined code, confirmed as "Others", 1 cell)
-      * R5, R8 == 0 -> 3       (guards only: no wave-1 cell is affected, because
+      * R5, R8 == 0 -> 3       (guards only: no 2026 cell is affected, because
                                 the final source file already replaced the zero
                                 codes of the first export with recorded responses)
 
