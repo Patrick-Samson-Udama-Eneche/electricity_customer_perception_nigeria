@@ -1,0 +1,5 @@
+midpoint_scheme,before_above_pct,after_above_pct
+low,20.1,80.9
+central,20.1,93.2
+high,46.0,93.2
+bounds (no imputation),12.6-66.7,76.7-99.4

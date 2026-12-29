@@ -1,0 +1,9 @@
+component,specification,n_terms,r_squared,adj_r_squared,f_pvalue,n_significant
+Consumer satisfaction,ordinal scores,20,0.242,0.19,1.5503456962629415e-09,7
+Consumer satisfaction,all categorical,37,0.295,0.199,8.327468447779215e-08,9
+Post-subsidy removal behaviour,ordinal scores,20,0.321,0.274,2.47854809202722e-15,5
+Post-subsidy removal behaviour,all categorical,37,0.501,0.432,3.782010805578114e-24,14
+Perceived impact,ordinal scores,20,0.456,0.418,8.431076248944893e-28,7
+Perceived impact,all categorical,37,0.616,0.564,4.2316755054111905e-38,21
+"Renewable-energy perceptions, intentions and uptake readiness",ordinal scores,20,0.363,0.319,7.310266730666785e-19,8
+"Renewable-energy perceptions, intentions and uptake readiness",all categorical,37,0.5,0.432,4.055981770231382e-24,13

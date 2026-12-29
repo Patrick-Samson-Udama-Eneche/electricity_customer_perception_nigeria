@@ -1,0 +1,54 @@
+variable,code,category,n,percent
+Density,1.0,Low-Density Layouts,54,17.5
+Density,2.0,Medium Density,42,13.6
+Density,3.0,High-Density Layouts,213,68.9
+Gender,1.0,Male,244,79.0
+Gender,2.0,Female,65,21.0
+Marital,1.0,Married,219,70.9
+Marital,2.0,Widowed,11,3.6
+Marital,3.0,Separated,20,6.5
+Marital,4.0,Single,59,19.1
+HomeRental,1.0,Own,54,17.5
+HomeRental,2.0,Rent,253,81.9
+HomeRental,3.0,Others,2,0.6
+HouseType,1.0,Room Apartment,113,36.6
+HouseType,2.0,1 Bedroom Flat (self-Con),52,16.8
+HouseType,3.0,2-4 Bedroom Flat,101,32.7
+HouseType,4.0,Detached/ Semi-detached Bungalow,28,9.1
+HouseType,5.0,Detached/ Semi-detached Duplex,15,4.9
+Employment,1.0,Self-employed,137,44.3
+Employment,2.0,Civil/ Public Servant,108,35.0
+Employment,4.0,Artisan,42,13.6
+Employment,5.0,Students,2,0.6
+Employment,6.0,Retired,20,6.5
+AgeGroup,1.0,18-25 Years,54,17.5
+AgeGroup,2.0,26-35 Years,42,13.6
+AgeGroup,3.0,36-45 Years,90,29.1
+AgeGroup,4.0,46-55 Years,76,24.6
+AgeGroup,5.0,56-65 Years,35,11.3
+AgeGroup,6.0,66 Years and Above,12,3.9
+Persons,1.0,1 Person,53,17.2
+Persons,2.0,2 Persons,38,12.3
+Persons,3.0,3 Persons,20,6.5
+Persons,4.0,4 Persons,48,15.5
+Persons,5.0,5 Persons,66,21.4
+Persons,6.0,6 Persons,77,24.9
+Persons,7.0,7 or more Persons,7,2.3
+EducationLevel,0.0,No formal education,4,1.3
+EducationLevel,1.0,SSCE,90,29.1
+EducationLevel,2.0,OND/ NCE,76,24.6
+EducationLevel,3.0,HND/ BSc Degree,99,32.0
+EducationLevel,4.0,Masters Degree,29,9.4
+EducationLevel,5.0,PhD,11,3.6
+MonthlyIncome,1.0,"N 100,000 and below",117,37.9
+MonthlyIncome,2.0,"N 101,000 – N 200,000",66,21.4
+MonthlyIncome,3.0,"N 201,000 – N 300,000",31,10.0
+MonthlyIncome,4.0,"N 301,000 - N 500,000",38,12.3
+MonthlyIncome,5.0,"N 500,000 - 700,000",35,11.3
+MonthlyIncome,6.0,"N 700,000 and Above",22,7.1
+Location,1.0,Trans Ekulu,22,7.1
+Location,2.0,GRA,34,11.0
+Location,3.0,New Haven,35,11.3
+Location,4.0,Maryland,7,2.3
+Location,5.0,Abakpa,148,47.9
+Location,6.0,Emene,63,20.4

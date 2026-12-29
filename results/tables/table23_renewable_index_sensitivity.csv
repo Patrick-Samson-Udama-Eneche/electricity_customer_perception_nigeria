@@ -1,0 +1,141 @@
+outcome,items,cronbach_alpha,outcome_mean,r_squared,predictor,B,SE,CI_low,CI_high,beta,p,sig
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,MonthlyIncome,-0.13,0.031,-0.191,-0.07,-0.404,0.0,True
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,HouseType: Detached/ Semi-detached Duplex,1.298,0.17,0.963,1.633,0.519,0.0,True
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,HouseType: 2-4 Bedroom Flat,0.545,0.096,0.355,0.734,0.476,0.0,True
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,Employment: Artisan,-0.323,0.092,-0.503,-0.143,-0.206,0.0005,True
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,AgeGroup,-0.092,0.028,-0.148,-0.036,-0.235,0.0013,True
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,HouseType: Detached/ Semi-detached Bungalow,0.422,0.137,0.152,0.693,0.226,0.0023,True
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,Employment: Civil/ Public Servant,0.183,0.072,0.042,0.324,0.162,0.0111,True
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,Gender: Female,-0.178,0.076,-0.328,-0.027,-0.135,0.0206,True
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,Marital: Widowed,-0.307,0.164,-0.631,0.016,-0.106,0.0622,False
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,Employment: Students,-0.505,0.338,-1.171,0.161,-0.075,0.1366,False
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,HomeRental: Rent,-0.12,0.09,-0.297,0.057,-0.086,0.1825,False
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,HouseType: 1 Bedroom Flat (self-Con),0.119,0.094,-0.066,0.304,0.083,0.2057,False
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,HomeRental: Others,0.442,0.363,-0.273,1.158,0.066,0.2247,False
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,Persons,0.029,0.025,-0.02,0.078,0.102,0.2413,False
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,Density: Medium Density,-0.123,0.109,-0.336,0.091,-0.078,0.2588,False
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,Marital: Separated,-0.052,0.123,-0.295,0.191,-0.024,0.6714,False
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,Density: High-Density Layouts,-0.03,0.104,-0.236,0.175,-0.026,0.7705,False
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,Marital: Single,0.027,0.104,-0.177,0.231,0.02,0.7935,False
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,EducationLevel,-0.007,0.032,-0.07,0.057,-0.014,0.8357,False
+Index as scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.625,3.59,0.363,Employment: Retired,-0.025,0.131,-0.282,0.232,-0.011,0.849,False
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,HouseType: 2-4 Bedroom Flat,0.492,0.086,0.323,0.661,0.455,0.0,True
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,HouseType: Detached/ Semi-detached Duplex,1.062,0.152,0.764,1.36,0.45,0.0,True
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,Employment: Artisan,-0.348,0.082,-0.509,-0.188,-0.235,0.0,True
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,AgeGroup,-0.09,0.025,-0.14,-0.04,-0.243,0.0004,True
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,HouseType: Detached/ Semi-detached Bungalow,0.418,0.122,0.177,0.658,0.237,0.0007,True
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,Employment: Students,-0.933,0.301,-1.526,-0.34,-0.148,0.0021,True
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,MonthlyIncome,-0.074,0.027,-0.128,-0.02,-0.243,0.0075,True
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,HouseType: 1 Bedroom Flat (self-Con),0.22,0.084,0.055,0.385,0.162,0.0091,True
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,Gender: Female,-0.142,0.068,-0.276,-0.008,-0.114,0.0373,True
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,Density: High-Density Layouts,-0.19,0.093,-0.372,-0.007,-0.173,0.0423,True
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,Marital: Separated,-0.223,0.11,-0.44,-0.007,-0.108,0.0433,True
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,HomeRental: Others,0.479,0.324,-0.158,1.116,0.076,0.1402,False
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,Persons,0.033,0.022,-0.011,0.076,0.121,0.1432,False
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,Employment: Civil/ Public Servant,0.09,0.064,-0.036,0.215,0.084,0.1609,False
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,HomeRental: Rent,-0.065,0.08,-0.222,0.092,-0.05,0.4157,False
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,Marital: Widowed,-0.112,0.146,-0.4,0.176,-0.041,0.4448,False
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,Density: Medium Density,-0.063,0.097,-0.253,0.128,-0.042,0.5184,False
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,Marital: Single,-0.042,0.092,-0.224,0.14,-0.033,0.6489,False
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,EducationLevel,0.009,0.029,-0.047,0.066,0.02,0.7527,False
+Index with R6 and R9 reverse-scored,"R1, R2, R3, R4, R5, R6, R7, R8, R9, R10",0.565,3.06,0.433,Employment: Retired,0.018,0.116,-0.211,0.247,0.009,0.8761,False
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,HouseType: Detached/ Semi-detached Duplex,0.837,0.244,0.357,1.317,0.261,0.0007,True
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,Employment: Retired,-0.55,0.187,-0.919,-0.182,-0.197,0.0035,True
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,HouseType: 2-4 Bedroom Flat,0.339,0.138,0.068,0.61,0.231,0.0145,True
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,Density: High-Density Layouts,-0.356,0.149,-0.65,-0.062,-0.239,0.0179,True
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,Employment: Artisan,-0.308,0.131,-0.566,-0.05,-0.153,0.0197,True
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,Employment: Civil/ Public Servant,-0.212,0.103,-0.414,-0.01,-0.147,0.0399,True
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,MonthlyIncome,-0.087,0.044,-0.174,-0.0,-0.212,0.0487,True
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,HomeRental: Rent,0.19,0.128,-0.063,0.443,0.106,0.1406,False
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,Gender: Female,-0.124,0.109,-0.339,0.092,-0.073,0.2593,False
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,AgeGroup,-0.04,0.041,-0.12,0.04,-0.08,0.3221,False
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,HouseType: Detached/ Semi-detached Bungalow,0.181,0.196,-0.206,0.567,0.075,0.3585,False
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,Marital: Widowed,-0.196,0.235,-0.659,0.267,-0.053,0.4054,False
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,Marital: Separated,0.141,0.177,-0.207,0.489,0.05,0.4259,False
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,HouseType: 1 Bedroom Flat (self-Con),0.1,0.135,-0.165,0.366,0.055,0.4568,False
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,EducationLevel,-0.032,0.046,-0.123,0.059,-0.052,0.4913,False
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,Persons,-0.013,0.036,-0.084,0.057,-0.036,0.7089,False
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,Marital: Single,-0.036,0.148,-0.328,0.256,-0.021,0.8075,False
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,Employment: Students,-0.087,0.484,-1.041,0.866,-0.01,0.8574,False
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,Density: Medium Density,-0.011,0.155,-0.317,0.295,-0.005,0.945,False
+Facet: Beliefs about cost-effectiveness and reliability (R1-R3),"R1, R2, R3",0.446,4.02,0.206,HomeRental: Others,0.006,0.52,-1.018,1.031,0.001,0.9901,False
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,Employment: Artisan,-0.9,0.187,-1.267,-0.533,-0.28,0.0,True
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,Employment: Civil/ Public Servant,0.564,0.146,0.277,0.851,0.244,0.0001,True
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,Employment: Students,-1.931,0.689,-3.288,-0.575,-0.141,0.0054,True
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,Marital: Widowed,-0.878,0.335,-1.536,-0.219,-0.148,0.0092,True
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,HouseType: Detached/ Semi-detached Duplex,0.871,0.347,0.188,1.553,0.17,0.0126,True
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,HouseType: 2-4 Bedroom Flat,0.396,0.196,0.011,0.782,0.169,0.0441,True
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,HomeRental: Rent,0.35,0.183,-0.01,0.71,0.123,0.0564,False
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,Employment: Retired,0.507,0.266,-0.017,1.031,0.113,0.0579,False
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,Density: High-Density Layouts,0.299,0.213,-0.119,0.718,0.126,0.1606,False
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,MonthlyIncome,0.085,0.063,-0.039,0.209,0.129,0.1766,False
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,Gender: Female,-0.181,0.156,-0.487,0.125,-0.067,0.2455,False
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,HomeRental: Others,-0.724,0.74,-2.182,0.733,-0.053,0.3287,False
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,AgeGroup,-0.054,0.058,-0.168,0.06,-0.067,0.3527,False
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,HouseType: Detached/ Semi-detached Bungalow,0.22,0.28,-0.33,0.77,0.057,0.4324,False
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,EducationLevel,0.05,0.066,-0.079,0.179,0.051,0.4485,False
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,Marital: Separated,-0.171,0.252,-0.666,0.324,-0.038,0.498,False
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,Persons,0.03,0.051,-0.07,0.13,0.052,0.5517,False
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,Marital: Single,0.111,0.211,-0.304,0.526,0.04,0.5993,False
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,HouseType: 1 Bedroom Flat (self-Con),0.062,0.192,-0.315,0.439,0.021,0.7474,False
+"Facet: Installation intentions (R5, R8)","R5, R8",0.786,3.83,0.371,Density: Medium Density,0.069,0.221,-0.366,0.504,0.021,0.7551,False
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,AgeGroup,-0.294,0.061,-0.414,-0.175,-0.355,0.0,True
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,HouseType: Detached/ Semi-detached Duplex,2.464,0.365,1.746,3.182,0.467,0.0,True
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,MonthlyIncome,-0.268,0.066,-0.398,-0.138,-0.394,0.0001,True
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,HomeRental: Rent,-0.713,0.192,-1.091,-0.334,-0.242,0.0003,True
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,HouseType: Detached/ Semi-detached Bungalow,1.081,0.294,0.502,1.66,0.274,0.0003,True
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,HouseType: 2-4 Bedroom Flat,0.736,0.206,0.33,1.142,0.304,0.0004,True
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,HomeRental: Others,2.043,0.779,0.51,3.576,0.144,0.0092,True
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,Employment: Civil/ Public Servant,0.375,0.153,0.073,0.677,0.158,0.0152,True
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,Gender: Female,-0.378,0.164,-0.7,-0.056,-0.136,0.0216,True
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,Marital: Separated,-0.436,0.265,-0.957,0.084,-0.095,0.1002,False
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,HouseType: 1 Bedroom Flat (self-Con),0.309,0.202,-0.087,0.706,0.102,0.126,False
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,Density: High-Density Layouts,-0.324,0.224,-0.765,0.116,-0.132,0.1482,False
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,Persons,0.073,0.053,-0.032,0.178,0.121,0.1713,False
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,Density: Medium Density,-0.29,0.233,-0.747,0.168,-0.088,0.214,False
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,Employment: Retired,0.325,0.28,-0.226,0.877,0.071,0.2465,False
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,EducationLevel,0.071,0.069,-0.065,0.207,0.07,0.3067,False
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,Employment: Students,-0.692,0.725,-2.119,0.735,-0.049,0.3409,False
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,Marital: Single,-0.107,0.222,-0.544,0.33,-0.037,0.6305,False
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,Employment: Artisan,0.066,0.196,-0.32,0.453,0.02,0.7351,False
+"Facet: Reported installation since the tariff increase (R4, R7)","R4, R7",0.663,2.11,0.345,Marital: Widowed,0.105,0.352,-0.588,0.798,0.017,0.7654,False
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,MonthlyIncome,-0.141,0.042,-0.223,-0.058,-0.331,0.0009,True
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,Density: High-Density Layouts,0.398,0.142,0.118,0.677,0.26,0.0055,True
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,HouseType: Detached/ Semi-detached Duplex,0.589,0.232,0.133,1.045,0.179,0.0115,True
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,Marital: Separated,0.427,0.168,0.096,0.758,0.148,0.0116,True
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,Employment: Civil/ Public Servant,0.233,0.098,0.041,0.425,0.157,0.0174,True
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,Employment: Students,1.07,0.461,0.164,1.977,0.121,0.0208,True
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,Marital: Widowed,-0.489,0.224,-0.929,-0.049,-0.128,0.0296,True
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,HouseType: 1 Bedroom Flat (self-Con),-0.252,0.128,-0.504,0.0,-0.133,0.0503,False
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,Marital: Single,0.173,0.141,-0.105,0.451,0.096,0.2211,False
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,HomeRental: Rent,-0.137,0.122,-0.377,0.104,-0.075,0.2633,False
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,Density: Medium Density,-0.151,0.148,-0.442,0.14,-0.073,0.3085,False
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,HouseType: 2-4 Bedroom Flat,0.132,0.131,-0.126,0.39,0.088,0.3139,False
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,EducationLevel,-0.039,0.044,-0.126,0.047,-0.063,0.3706,False
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,Gender: Female,-0.089,0.104,-0.293,0.116,-0.051,0.3948,False
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,Employment: Retired,-0.108,0.178,-0.458,0.243,-0.037,0.5456,False
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,Employment: Artisan,0.063,0.125,-0.182,0.308,0.03,0.6142,False
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,Persons,-0.008,0.034,-0.075,0.059,-0.022,0.8068,False
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,HomeRental: Others,-0.091,0.495,-1.065,0.883,-0.01,0.854,False
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,AgeGroup,-0.006,0.039,-0.082,0.07,-0.011,0.8787,False
+"Facet: Perceived cost barriers (R6, R9)","R6, R9",0.708,4.32,0.321,HouseType: Detached/ Semi-detached Bungalow,0.012,0.187,-0.356,0.379,0.005,0.9504,False
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,MonthlyIncome,-0.392,0.083,-0.556,-0.229,-0.468,0.0,True
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,HouseType: Detached/ Semi-detached Duplex,2.62,0.459,1.716,3.523,0.403,0.0,True
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,HouseType: 2-4 Bedroom Flat,1.902,0.26,1.392,2.413,0.639,0.0,True
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,HomeRental: Rent,-0.77,0.242,-1.246,-0.293,-0.212,0.0016,True
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,Employment: Artisan,-0.767,0.247,-1.253,-0.281,-0.188,0.0021,True
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,HouseType: Detached/ Semi-detached Bungalow,1.057,0.37,0.329,1.786,0.217,0.0046,True
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,HouseType: 1 Bedroom Flat (self-Con),0.653,0.254,0.154,1.152,0.175,0.0105,True
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,Persons,0.142,0.067,0.01,0.275,0.191,0.0352,True
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,HomeRental: Others,1.949,0.98,0.02,3.878,0.112,0.0477,True
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,Employment: Students,-1.682,0.912,-3.478,0.113,-0.097,0.0662,False
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,Marital: Separated,-0.587,0.333,-1.242,0.069,-0.103,0.0791,False
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,Density: Medium Density,-0.453,0.293,-1.029,0.123,-0.111,0.1228,False
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,EducationLevel,-0.134,0.087,-0.305,0.037,-0.108,0.1245,False
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,AgeGroup,-0.094,0.077,-0.245,0.057,-0.092,0.2199,False
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,Employment: Civil/ Public Servant,0.12,0.193,-0.26,0.501,0.041,0.5335,False
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,Gender: Female,-0.111,0.206,-0.517,0.294,-0.033,0.5892,False
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,Employment: Retired,-0.047,0.352,-0.741,0.647,-0.008,0.894,False
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,Marital: Single,0.026,0.279,-0.524,0.576,0.007,0.9264,False
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,Marital: Widowed,0.036,0.443,-0.835,0.908,0.005,0.9348,False
+Facet: Willingness to borrow (R10),R10,,3.29,0.314,Density: High-Density Layouts,0.018,0.281,-0.536,0.572,0.006,0.9496,False

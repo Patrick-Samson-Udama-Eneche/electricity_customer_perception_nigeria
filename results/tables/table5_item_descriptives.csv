@@ -1,0 +1,41 @@
+construct,item,wording,n,mean,sd,min,max
+Consumer satisfaction,C1,I am satisfied with the new Band A electricity price,309,2.029,1.036,1.0,5.0
+Consumer satisfaction,C2,I am satisfied with the electricity supply since the tariff increase,309,2.414,1.315,1.0,5.0
+Consumer satisfaction,C3,The duration of power supply has increased since the new electricity tariff,309,2.634,1.314,1.0,5.0
+Consumer satisfaction,C4,I receive up to 20 hours power supply per day,309,2.472,1.213,1.0,5.0
+Consumer satisfaction,C5,The number of outages per day has reduced since the tariff increase,309,2.586,1.229,1.0,5.0
+Consumer satisfaction,C6,The outage(s) duration has reduced since the tariff increase,309,2.595,1.22,1.0,5.0
+Consumer satisfaction,C7,The quality of the electricity supply has improved since the tariff increase,309,2.485,1.313,1.0,5.0
+Consumer satisfaction,C8,"I am willing to continue paying the electricity tariff, for the electricity company to maintain the current electricity supply we receive",309,2.068,1.086,1.0,5.0
+Consumer satisfaction,C9,I am willing to pay more to improve electricity supply,309,3.227,1.284,1.0,5.0
+Consumer satisfaction,C10,The time taken by the electricity distribution company to respond to fault (e.g. transformer breakdown) has improved,309,2.748,1.182,1.0,5.0
+Post-subsidy removal behaviour,P1,I have replaced energy-consuming appliances with energy-saving appliances,309,4.146,0.981,1.0,5.0
+Post-subsidy removal behaviour,P2,I am now mindful of buying only energy-saving appliances,309,4.385,0.775,1.0,5.0
+Post-subsidy removal behaviour,P3,I have adjusted electrical appliance usage to reduce energy consumption,309,4.359,0.657,1.0,5.0
+Post-subsidy removal behaviour,P4,I turn off lights when I leave the room,309,4.369,0.845,1.0,5.0
+Post-subsidy removal behaviour,P5,I unplug electrical and electronic appliances when they are not in use,309,4.22,0.952,1.0,5.0
+Post-subsidy removal behaviour,P6,I often go many days without electricity because I did not recharge my pre-paid meter,309,2.88,1.504,1.0,5.0
+Post-subsidy removal behaviour,P7,I make use of rechargeable lighting to reduce my energy consumption,309,3.081,1.561,1.0,5.0
+Post-subsidy removal behaviour,P8,I have reduced usage of some electrical appliances to reduce energy consumption,309,3.816,1.085,1.0,5.0
+Post-subsidy removal behaviour,P9,I have completely stopped using some appliances to reduce energy consumption,309,3.385,1.537,1.0,5.0
+Post-subsidy removal behaviour,P10,I use other electricity sources to meet my household needs since the tariff increase,309,2.773,1.544,1.0,5.0
+Perceived impact,PI1,I have stopped using grid-electricity supply since the electricity tariff increase,309,1.706,0.944,1.0,5.0
+Perceived impact,PI2,The tariff increase has impacted negatively on my household disposable income,309,3.761,1.354,1.0,5.0
+Perceived impact,PI3,"The tariff increase has reduced my affordability for other household necessities such as food, housing, transport",309,3.301,1.415,1.0,5.0
+Perceived impact,PI4,I forego other household necessities to be able to afford the electricity purchase,309,3.11,1.466,1.0,5.0
+Perceived impact,PI5,I have reduced my household energy consumption due to the electricity tariff increase,309,4.071,1.091,1.0,5.0
+Perceived impact,PI6,The intentional reduction in electricity consumption and affordability affects my comfort and general well-being,309,3.767,1.316,1.0,5.0
+Perceived impact,PI8,I have shifted from using electricity for cooking to using charcoal or firewood.,309,2.608,1.503,1.0,5.0
+Perceived impact,PI9,I have shifted from using electricity for heating to using charcoal or firewood.,309,2.605,1.516,1.0,5.0
+Perceived impact,PI10,"Reduced use of electricity due to higher tariff, for lighting impacts my children or wards education (doing homework, reading books, etc.)",309,3.553,1.405,1.0,5.0
+Perceived impact,PI11,Inability to afford electricity widens the socioeconomic gap between the affluent and the poor,309,4.44,0.675,1.0,5.0
+"Renewable-energy perceptions, intentions and uptake readiness",R1,"With the new electricity tariff, solar system is more cost-effective.",309,3.984,1.055,1.0,5.0
+"Renewable-energy perceptions, intentions and uptake readiness",R2,Solar is cheaper than grid-power power supply in the long run,309,4.029,1.109,1.0,5.0
+"Renewable-energy perceptions, intentions and uptake readiness",R3,Solar is more reliable than the grid-supply,309,4.042,0.815,1.0,5.0
+"Renewable-energy perceptions, intentions and uptake readiness",R4,"I have installed solar system in my home, after the electricity tariff increase",309,1.99,1.172,1.0,5.0
+"Renewable-energy perceptions, intentions and uptake readiness",R5,I am considering installing solar system in my home,309,3.738,1.274,1.0,5.0
+"Renewable-energy perceptions, intentions and uptake readiness",R6,The initial investment cost of installing solar system is a major challenge for me,309,4.314,0.778,1.0,5.0
+"Renewable-energy perceptions, intentions and uptake readiness",R7,I installed batteries (battery energy storage system (BESS)) since the new electricity tariff,309,2.239,1.442,1.0,5.0
+"Renewable-energy perceptions, intentions and uptake readiness",R8,I am considering installing batteries (battery energy storage system (BESS)) in my home,309,3.916,1.153,1.0,5.0
+"Renewable-energy perceptions, intentions and uptake readiness",R9,The initial investment cost of installing the battery energy storage system is a major challenge for me,309,4.324,0.833,2.0,5.0
+"Renewable-energy perceptions, intentions and uptake readiness",R10,I am willing to take out loan to purchase and install solar power system in my home,309,3.291,1.398,1.0,5.0

@@ -1,0 +1,81 @@
+component,predictor,B_OLS,SE_OLS,p_OLS,B_ML,SE_ML,p_ML,B_REML,SE_REML,p_REML
+Consumer satisfaction,AgeGroup,-0.093,0.044,0.0359,-0.093,0.043,0.0304,-0.09,0.044,0.0404
+Consumer satisfaction,Persons,-0.015,0.039,0.6912,-0.015,0.038,0.6943,-0.012,0.039,0.7593
+Consumer satisfaction,EducationLevel,-0.014,0.05,0.7796,-0.014,0.048,0.7677,-0.017,0.05,0.7415
+Consumer satisfaction,MonthlyIncome,-0.036,0.048,0.4507,-0.039,0.047,0.4165,-0.047,0.049,0.3379
+Consumer satisfaction,Density: Medium Density,-0.341,0.169,0.0442,-0.344,0.168,0.04,-0.358,0.213,0.094
+Consumer satisfaction,Density: High-Density Layouts,-0.479,0.162,0.0034,-0.485,0.162,0.0027,-0.468,0.213,0.0279
+Consumer satisfaction,Gender: Female,-0.263,0.119,0.0278,-0.264,0.115,0.0214,-0.269,0.118,0.0229
+Consumer satisfaction,Marital: Widowed,-0.297,0.256,0.2464,-0.299,0.247,0.2254,-0.306,0.254,0.2282
+Consumer satisfaction,Marital: Separated,0.061,0.192,0.7512,0.061,0.185,0.7401,0.063,0.191,0.7422
+Consumer satisfaction,Marital: Single,-0.067,0.161,0.6795,-0.063,0.157,0.689,-0.046,0.162,0.7786
+Consumer satisfaction,HomeRental: Rent,-0.335,0.14,0.017,-0.333,0.135,0.0138,-0.324,0.139,0.0199
+Consumer satisfaction,HomeRental: Others,-1.26,0.566,0.0268,-1.259,0.546,0.021,-1.261,0.563,0.0251
+Consumer satisfaction,HouseType: 1 Bedroom Flat (self-Con),-0.173,0.146,0.2379,-0.174,0.141,0.2183,-0.179,0.146,0.2203
+Consumer satisfaction,HouseType: 2-4 Bedroom Flat,0.49,0.15,0.0012,0.493,0.145,0.0007,0.505,0.15,0.0007
+Consumer satisfaction,HouseType: Detached/ Semi-detached Bungalow,0.185,0.214,0.3872,0.193,0.209,0.3567,0.223,0.216,0.3004
+Consumer satisfaction,HouseType: Detached/ Semi-detached Duplex,0.079,0.265,0.7652,0.084,0.256,0.7435,0.099,0.264,0.708
+Consumer satisfaction,Employment: Civil/ Public Servant,-0.21,0.111,0.0603,-0.208,0.108,0.0549,-0.195,0.112,0.0829
+Consumer satisfaction,Employment: Artisan,0.14,0.143,0.3281,0.136,0.138,0.3256,0.124,0.142,0.3824
+Consumer satisfaction,Employment: Students,-0.754,0.527,0.1531,-0.748,0.511,0.1427,-0.674,0.558,0.2265
+Consumer satisfaction,Employment: Retired,-0.381,0.203,0.0619,-0.384,0.197,0.0506,-0.393,0.203,0.0521
+Post-subsidy removal behaviour,AgeGroup,0.033,0.033,0.318,0.033,0.032,0.3001,0.033,0.033,0.3167
+Post-subsidy removal behaviour,Persons,0.004,0.029,0.888,0.004,0.028,0.8839,0.004,0.029,0.8879
+Post-subsidy removal behaviour,EducationLevel,-0.063,0.038,0.0945,-0.063,0.037,0.0822,-0.063,0.038,0.0928
+Post-subsidy removal behaviour,MonthlyIncome,0.036,0.036,0.3251,0.036,0.035,0.307,0.036,0.036,0.323
+Post-subsidy removal behaviour,Density: Medium Density,0.311,0.127,0.0151,0.311,0.123,0.0113,0.311,0.127,0.0142
+Post-subsidy removal behaviour,Density: High-Density Layouts,0.48,0.122,0.0001,0.48,0.118,0.0,0.48,0.122,0.0001
+Post-subsidy removal behaviour,Gender: Female,0.171,0.09,0.0574,0.171,0.087,0.0481,0.171,0.09,0.0563
+Post-subsidy removal behaviour,Marital: Widowed,0.078,0.193,0.6871,0.078,0.186,0.6762,0.078,0.193,0.6867
+Post-subsidy removal behaviour,Marital: Separated,0.069,0.145,0.6362,0.069,0.14,0.6238,0.069,0.145,0.6358
+Post-subsidy removal behaviour,Marital: Single,0.324,0.122,0.0081,0.324,0.117,0.0057,0.324,0.121,0.0076
+Post-subsidy removal behaviour,HomeRental: Rent,0.33,0.105,0.0019,0.33,0.102,0.0011,0.33,0.105,0.0017
+Post-subsidy removal behaviour,HomeRental: Others,0.314,0.426,0.4616,0.314,0.412,0.4451,0.314,0.426,0.4606
+Post-subsidy removal behaviour,HouseType: 1 Bedroom Flat (self-Con),-0.095,0.11,0.3923,-0.095,0.106,0.3745,-0.095,0.11,0.3894
+Post-subsidy removal behaviour,HouseType: 2-4 Bedroom Flat,-0.512,0.113,0.0,-0.512,0.109,0.0,-0.512,0.113,0.0
+Post-subsidy removal behaviour,HouseType: Detached/ Semi-detached Bungalow,-0.058,0.161,0.7201,-0.058,0.155,0.71,-0.058,0.16,0.7181
+Post-subsidy removal behaviour,HouseType: Detached/ Semi-detached Duplex,0.184,0.2,0.3575,0.184,0.193,0.3398,0.184,0.2,0.3568
+Post-subsidy removal behaviour,Employment: Civil/ Public Servant,0.081,0.084,0.3356,0.081,0.081,0.3173,0.081,0.083,0.3317
+Post-subsidy removal behaviour,Employment: Artisan,-0.05,0.107,0.6404,-0.05,0.104,0.6281,-0.05,0.107,0.6396
+Post-subsidy removal behaviour,Employment: Students,0.672,0.397,0.0916,0.672,0.383,0.0793,0.672,0.395,0.089
+Post-subsidy removal behaviour,Employment: Retired,0.277,0.153,0.0715,0.277,0.148,0.0609,0.277,0.153,0.0704
+Perceived impact,AgeGroup,0.145,0.038,0.0002,0.145,0.037,0.0001,0.145,0.038,0.0001
+Perceived impact,Persons,0.029,0.034,0.3946,0.029,0.033,0.3771,0.031,0.034,0.353
+Perceived impact,EducationLevel,-0.073,0.044,0.0967,-0.073,0.042,0.0841,-0.068,0.043,0.1176
+Perceived impact,MonthlyIncome,0.01,0.042,0.8174,0.01,0.04,0.8107,0.009,0.042,0.8203
+Perceived impact,Density: Medium Density,0.089,0.147,0.5465,0.089,0.141,0.5305,0.282,0.5,0.5723
+Perceived impact,Density: High-Density Layouts,0.638,0.141,0.0,0.638,0.134,0.0,0.948,0.727,0.192
+Perceived impact,Gender: Female,0.274,0.103,0.0083,0.274,0.1,0.0059,0.281,0.103,0.0061
+Perceived impact,Marital: Widowed,0.033,0.222,0.8836,0.033,0.214,0.8794,0.04,0.22,0.8544
+Perceived impact,Marital: Separated,-0.098,0.167,0.5563,-0.098,0.161,0.5417,-0.086,0.166,0.6039
+Perceived impact,Marital: Single,0.379,0.14,0.0072,0.379,0.135,0.005,0.367,0.14,0.0086
+Perceived impact,HomeRental: Rent,0.035,0.121,0.7725,0.035,0.117,0.7642,0.028,0.12,0.8156
+Perceived impact,HomeRental: Others,0.125,0.491,0.7996,0.125,0.474,0.7923,0.176,0.487,0.7175
+Perceived impact,HouseType: 1 Bedroom Flat (self-Con),-0.049,0.127,0.7019,-0.049,0.123,0.6908,-0.015,0.13,0.9093
+Perceived impact,HouseType: 2-4 Bedroom Flat,-0.486,0.13,0.0002,-0.486,0.126,0.0001,-0.486,0.129,0.0002
+Perceived impact,HouseType: Detached/ Semi-detached Bungalow,-0.577,0.186,0.0021,-0.577,0.179,0.0013,-0.6,0.185,0.0012
+Perceived impact,HouseType: Detached/ Semi-detached Duplex,-0.778,0.23,0.0008,-0.778,0.222,0.0005,-0.764,0.228,0.0008
+Perceived impact,Employment: Civil/ Public Servant,-0.064,0.097,0.5111,-0.064,0.093,0.4946,-0.086,0.098,0.3836
+Perceived impact,Employment: Artisan,0.076,0.124,0.5399,0.076,0.119,0.5249,0.082,0.123,0.504
+Perceived impact,Employment: Students,0.392,0.457,0.3923,0.392,0.441,0.3744,0.249,0.519,0.631
+Perceived impact,Employment: Retired,-0.182,0.177,0.303,-0.182,0.171,0.2851,-0.185,0.175,0.2892
+"Renewable-energy perceptions, intentions and uptake readiness",AgeGroup,-0.092,0.028,0.0013,-0.092,0.027,0.0008,-0.092,0.028,0.0011
+"Renewable-energy perceptions, intentions and uptake readiness",Persons,0.029,0.025,0.2413,0.029,0.024,0.2238,0.029,0.025,0.2401
+"Renewable-energy perceptions, intentions and uptake readiness",EducationLevel,-0.007,0.032,0.8357,-0.007,0.031,0.8298,-0.007,0.032,0.8356
+"Renewable-energy perceptions, intentions and uptake readiness",MonthlyIncome,-0.13,0.031,0.0,-0.13,0.03,0.0,-0.13,0.031,0.0
+"Renewable-energy perceptions, intentions and uptake readiness",Density: Medium Density,-0.123,0.109,0.2588,-0.123,0.105,0.2402,-0.123,0.108,0.2541
+"Renewable-energy perceptions, intentions and uptake readiness",Density: High-Density Layouts,-0.03,0.104,0.7705,-0.03,0.1,0.7611,-0.03,0.102,0.7654
+"Renewable-energy perceptions, intentions and uptake readiness",Gender: Female,-0.178,0.076,0.0206,-0.178,0.074,0.0159,-0.178,0.076,0.0199
+"Renewable-energy perceptions, intentions and uptake readiness",Marital: Widowed,-0.307,0.164,0.0622,-0.307,0.159,0.0525,-0.307,0.164,0.0612
+"Renewable-energy perceptions, intentions and uptake readiness",Marital: Separated,-0.052,0.123,0.6714,-0.052,0.119,0.6601,-0.052,0.123,0.6711
+"Renewable-energy perceptions, intentions and uptake readiness",Marital: Single,0.027,0.104,0.7935,0.027,0.1,0.7861,0.027,0.104,0.7932
+"Renewable-energy perceptions, intentions and uptake readiness",HomeRental: Rent,-0.12,0.09,0.1825,-0.12,0.087,0.1662,-0.12,0.09,0.1813
+"Renewable-energy perceptions, intentions and uptake readiness",HomeRental: Others,0.442,0.363,0.2247,0.442,0.351,0.2075,0.442,0.363,0.2236
+"Renewable-energy perceptions, intentions and uptake readiness",HouseType: 1 Bedroom Flat (self-Con),0.119,0.094,0.2057,0.119,0.091,0.1889,0.119,0.094,0.2047
+"Renewable-energy perceptions, intentions and uptake readiness",HouseType: 2-4 Bedroom Flat,0.545,0.096,0.0,0.545,0.093,0.0,0.545,0.096,0.0
+"Renewable-energy perceptions, intentions and uptake readiness",HouseType: Detached/ Semi-detached Bungalow,0.422,0.137,0.0023,0.422,0.132,0.0014,0.422,0.137,0.0021
+"Renewable-energy perceptions, intentions and uptake readiness",HouseType: Detached/ Semi-detached Duplex,1.298,0.17,0.0,1.298,0.164,0.0,1.298,0.17,0.0
+"Renewable-energy perceptions, intentions and uptake readiness",Employment: Civil/ Public Servant,0.183,0.072,0.0111,0.183,0.069,0.0081,0.183,0.072,0.0106
+"Renewable-energy perceptions, intentions and uptake readiness",Employment: Artisan,-0.323,0.092,0.0005,-0.323,0.088,0.0003,-0.323,0.092,0.0004
+"Renewable-energy perceptions, intentions and uptake readiness",Employment: Students,-0.505,0.338,0.1366,-0.505,0.327,0.1221,-0.505,0.338,0.1354
+"Renewable-energy perceptions, intentions and uptake readiness",Employment: Retired,-0.025,0.131,0.849,-0.025,0.126,0.8435,-0.025,0.131,0.8488

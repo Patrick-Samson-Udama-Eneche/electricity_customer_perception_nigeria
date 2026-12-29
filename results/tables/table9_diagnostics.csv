@@ -1,0 +1,5 @@
+component,n,r_squared,adj_r_squared,f_statistic,f_pvalue,shapiro_W,shapiro_p,breusch_pagan_LM,breusch_pagan_p,durbin_watson,n_influential_cooks
+Consumer satisfaction,309,0.242,0.19,4.607,1.5503456962629415e-09,0.985,0.0027,33.682,0.0284,1.638,21
+Post-subsidy removal behaviour,309,0.321,0.274,6.812,2.47854809202722e-15,0.989,0.0168,39.83,0.0052,1.718,13
+Perceived impact,309,0.456,0.418,12.053,8.431076248944893e-28,0.983,0.0008,63.094,0.0,1.867,18
+"Renewable-energy perceptions, intentions and uptake readiness",309,0.363,0.319,8.214,7.310266730666785e-19,0.995,0.4686,62.136,0.0,1.932,22

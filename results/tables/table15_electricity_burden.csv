@@ -1,0 +1,13 @@
+midpoint_scheme,residential_density,n,mean_burden_before_pct,median_burden_before_pct,mean_burden_after_pct,median_burden_after_pct
+low,Low density,54,9.1,6.0,17.8,12.0
+low,Medium density,42,9.3,8.0,22.0,19.9
+low,High density,213,4.9,3.3,17.7,10.0
+low,All households,309,6.2,5.0,18.3,18.0
+central,Low density,54,10.4,7.1,20.3,14.2
+central,Medium density,42,9.5,7.5,21.7,17.5
+central,High density,213,8.8,6.7,23.3,20.0
+central,All households,309,9.2,6.7,22.6,20.0
+high,Low density,54,13.7,7.1,28.6,16.2
+high,Medium density,42,10.9,8.0,25.8,18.6
+high,High density,213,16.3,20.0,36.0,40.0
+high,All households,309,15.1,10.0,33.3,26.0

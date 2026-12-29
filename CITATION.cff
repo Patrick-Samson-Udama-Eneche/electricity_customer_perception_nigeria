@@ -1,0 +1,65 @@
+# Citation metadata. Zenodo reads this file when it archives a GitHub release,
+# so the deposition is pre-filled from here.
+#
+# NOTE: `type: dataset` below is the Zenodo resource type we intend - we deposit
+# data and code together as ONE record, typed as a Dataset. The GitHub
+# integration does not reliably honour it and defaults new records to Software,
+# so we set the type by hand on every published version.
+#
+# The doi field is added once Zenodo has archived the first release.
+
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+type: dataset
+title: >-
+  Household perceptions of the 2024 Band A electricity tariff reform in
+  Enugu, Nigeria: survey data and reproducible analysis
+abstract: >-
+  Survey data and a fully reproducible analysis pipeline measuring household
+  responses to Nigeria's April 2024 Band A electricity tariff reform across six
+  neighbourhoods of the Enugu metropolis (n = 309). Four components are measured
+  and modelled separately: consumer satisfaction, post-subsidy removal
+  behaviour, perceived impact, and renewable-energy perceptions, intentions and
+  uptake readiness. The
+  repository contains the anonymised coded dataset, its codebook, the analysis
+  code, and all generated tables and figures. The survey is designed for annual
+  repetition with the same instrument and pipeline.
+
+authors:
+  - family-names: Eneche
+    given-names: Patrick Samson Udama
+    orcid: "https://orcid.org/0000-0002-0505-9677"
+    affiliation: >-
+      Faculty of Geo-Information Science and Earth Observation, University of
+      Twente, Enschede, The Netherlands
+  - family-names: Okafor
+    given-names: Chukwuebuka C.
+    orcid: "https://orcid.org/0000-0002-7753-4751"
+    affiliation: >-
+      Center for Excellence in Environmental Management and Green Energy
+      (CEMAGE), University of Nigeria, 410001, Enugu, Nigeria
+
+keywords:
+  - electricity tariff
+  - subsidy reform
+  - consumer satisfaction
+  - energy poverty
+  - renewable energy adoption
+  - household survey
+  - Nigeria
+  - Enugu
+  - Band A
+
+# Data are CC-BY-4.0. The analysis code in src/ and notebooks/ is MIT. A Zenodo
+# record carries one licence field, so the code licence is stated in the record
+# description and in LICENSE.
+license: CC-BY-4.0
+version: 1.0.0
+date-released: "2026-12-29"
+repository-code: "https://github.com/Patrick-Samson-Udama-Eneche/electricity_customer_perception_nigeria"
+url: "https://github.com/Patrick-Samson-Udama-Eneche/electricity_customer_perception_nigeria"
+
+contact:
+  - family-names: Eneche
+    given-names: Patrick Samson Udama
+    email: p.s.u.eneche@utwente.nl

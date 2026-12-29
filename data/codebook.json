@@ -1,0 +1,497 @@
+{
+  "value_labels": {
+    "Density": {
+      "1.0": "Low-Density Layouts",
+      "2.0": "Medium Density",
+      "3.0": "High-Density Layouts"
+    },
+    "Location": {
+      "1.0": "Trans Ekulu",
+      "2.0": "GRA",
+      "3.0": "New Haven",
+      "4.0": "Maryland",
+      "5.0": "Abakpa",
+      "6.0": "Emene"
+    },
+    "Gender": {
+      "1.0": "Male",
+      "2.0": "Female"
+    },
+    "AgeGroup": {
+      "1.0": "18-25 Years",
+      "2.0": "26-35 Years",
+      "3.0": "36-45 Years",
+      "4.0": "46-55 Years",
+      "5.0": "56-65 Years",
+      "6.0": "66 Years and Above"
+    },
+    "Marital": {
+      "1.0": "Married",
+      "2.0": "Widowed",
+      "3.0": "Separated",
+      "4.0": "Single"
+    },
+    "Persons": {
+      "1.0": "1 Person",
+      "2.0": "2 Persons",
+      "3.0": "3 Persons",
+      "4.0": "4 Persons",
+      "5.0": "5 Persons",
+      "6.0": "6 Persons",
+      "7.0": "7 or more Persons"
+    },
+    "HomeRental": {
+      "1.0": "Own",
+      "2.0": "Rent",
+      "3.0": "Others"
+    },
+    "HouseType": {
+      "1.0": "Room Apartment",
+      "2.0": "1 Bedroom Flat (self-Con)",
+      "3.0": "2-4 Bedroom Flat",
+      "4.0": "Detached/ Semi-detached Bungalow",
+      "5.0": "Detached/ Semi-detached Duplex"
+    },
+    "EducationLevel": {
+      "0.0": "No formal education",
+      "1.0": "SSCE",
+      "2.0": "OND/ NCE",
+      "3.0": "HND/ BSc Degree",
+      "4.0": "Masters Degree",
+      "5.0": "PhD"
+    },
+    "Employment": {
+      "1.0": "Self-employed",
+      "2.0": "Civil/ Public Servant",
+      "3.0": "Farmer",
+      "4.0": "Artisan",
+      "5.0": "Students",
+      "6.0": "Retired",
+      "7.0": "Unemployed",
+      "8.0": "Others"
+    },
+    "MonthlyIncome": {
+      "1.0": "N 100,000 and below",
+      "2.0": "N 101,000 – N 200,000",
+      "3.0": "N 201,000 – N 300,000",
+      "4.0": "N 301,000 - N 500,000",
+      "5.0": "N 500,000 - 700,000",
+      "6.0": "N 700,000 and Above"
+    },
+    "BEFOREElectricityCost": {
+      "1.0": "N 10,000 and below",
+      "2.0": "N 10,001 – N 20,000",
+      "3.0": "N 20,001 – N 30,000",
+      "4.0": "N 30,001 - N 40,000",
+      "5.0": "N 40,001 - N 50,000",
+      "6.0": "N 50,000 and above"
+    },
+    "AFTERElectricity": {
+      "1.0": "N 10,000 – N 20,000",
+      "2.0": "N 20,001 – N 40,000",
+      "3.0": "N 40,001 – N 60,000",
+      "4.0": "N 60,001 – N 80,000",
+      "5.0": "N 80,001 and above"
+    },
+    "C1": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "C2": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "C3": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "C4": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "C5": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "C6": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "C7": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "C8": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "C9": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "C10": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "P1": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "P2": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "P3": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "P4": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "P5": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "P6": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "P7": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "P8": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "P9": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "P10": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "PI1": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "PI2": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "PI3": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "PI4": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "PI5": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "PI6": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "PI8": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "PI9": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "PI10": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "PI11": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "R1": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "R2": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "R3": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "R4": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "R5": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "R6": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "R7": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "R8": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "R9": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    },
+    "R10": {
+      "1.0": "Strongly Disagree",
+      "2.0": "Disagree",
+      "3.0": "Not Sure",
+      "4.0": "Agree",
+      "5.0": "Strongly Agree"
+    }
+  },
+  "measure": {
+    "Density": "nominal",
+    "Location": "nominal",
+    "Gender": "nominal",
+    "AgeGroup": "nominal",
+    "Marital": "nominal",
+    "Persons": "nominal",
+    "HomeRental": "nominal",
+    "HouseType": "nominal",
+    "EducationLevel": "nominal",
+    "Employment": "nominal",
+    "MonthlyIncome": "nominal",
+    "BEFOREElectricityCost": "nominal",
+    "AFTERElectricity": "nominal",
+    "C1": "nominal",
+    "C2": "nominal",
+    "C3": "nominal",
+    "C4": "nominal",
+    "C5": "nominal",
+    "C6": "nominal",
+    "C7": "nominal",
+    "C8": "nominal",
+    "C9": "nominal",
+    "C10": "nominal",
+    "P1": "nominal",
+    "P2": "nominal",
+    "P3": "nominal",
+    "P4": "nominal",
+    "P5": "nominal",
+    "P6": "nominal",
+    "P7": "nominal",
+    "P8": "nominal",
+    "P9": "nominal",
+    "P10": "nominal",
+    "PI1": "nominal",
+    "PI2": "nominal",
+    "PI3": "nominal",
+    "PI4": "nominal",
+    "PI5": "nominal",
+    "PI6": "nominal",
+    "PI8": "nominal",
+    "PI9": "nominal",
+    "PI10": "nominal",
+    "PI11": "nominal",
+    "R1": "nominal",
+    "R2": "nominal",
+    "R3": "nominal",
+    "R4": "nominal",
+    "R5": "nominal",
+    "R6": "nominal",
+    "R7": "nominal",
+    "R8": "nominal",
+    "R9": "nominal",
+    "R10": "nominal",
+    "ConsumerSatisfaction": "scale",
+    "AnovaP": "scale",
+    "AnovaPI": "scale",
+    "AnovaR": "scale"
+  },
+  "variable_labels": {
+    "Density": null,
+    "Location": null,
+    "Gender": null,
+    "AgeGroup": null,
+    "Marital": null,
+    "Persons": null,
+    "HomeRental": null,
+    "HouseType": null,
+    "EducationLevel": null,
+    "Employment": null,
+    "MonthlyIncome": null,
+    "BEFOREElectricityCost": null,
+    "AFTERElectricity": null,
+    "C1": "I am satisfied with the new Band A electricity price",
+    "C2": "I am satisfied with the electricity supply since the tariff increase",
+    "C3": "The duration of power supply has increased since the new electricity tariff",
+    "C4": "I receive up to 20 hours power supply per day",
+    "C5": "The number of outages per day has reduced since the tariff increase",
+    "C6": "The outage(s) duration has reduced since the tariff increase",
+    "C7": "The quality of the electricity supply has improved since the tariff increase",
+    "C8": "I am willing to continue paying the electricity tariff, for the electricity company to maintain the current electricity supply we receive",
+    "C9": "I am willing to pay more to improve electricity supply",
+    "C10": "The time taken by the electricity distribution company to respond to fault (e.g. transformer breakdown) has improved",
+    "P1": "I have replaced energy-consuming appliances with energy-saving appliances",
+    "P2": "I am now mindful of buying only energy-saving appliances",
+    "P3": "I have adjusted electrical appliance usage to reduce energy consumption",
+    "P4": "I turn off lights when I leave the room",
+    "P5": "I unplug electrical and electronic appliances when they are not in use",
+    "P6": "I often go many days without electricity because I did not recharge my pre-paid meter",
+    "P7": "I make use of rechargeable lighting to reduce my energy consumption",
+    "P8": "I have reduced usage of some electrical appliances to reduce energy consumption",
+    "P9": "I have completely stopped using some appliances to reduce energy consumption",
+    "P10": "I use other electricity sources to meet my household needs since the tariff increase",
+    "PI1": "I have stopped using grid-electricity supply since the electricity tariff increase",
+    "PI2": "The tariff increase has impacted negatively on my household disposable income",
+    "PI3": "The tariff increase has reduced my affordability for other household necessities such as food, housing, transport",
+    "PI4": "I forego other household necessities to be able to afford the electricity purchase",
+    "PI5": "I have reduced my household energy consumption due to the electricity tariff increase",
+    "PI6": "The intentional reduction in electricity consumption and affordability affects my comfort and general well-being",
+    "PI8": "I have shifted from using electricity for cooking to using charcoal or firewood.",
+    "PI9": "I have shifted from using electricity for heating to using charcoal or firewood.",
+    "PI10": "Reduced use of electricity due to higher tariff, for lighting impacts my children or wards education (doing homework, reading books, etc.)",
+    "PI11": "Inability to afford electricity widens the socioeconomic gap between the affluent and the poor",
+    "R1": "With the new electricity tariff, solar system is more cost-effective.",
+    "R2": "Solar is cheaper than grid-power power supply in the long run",
+    "R3": "Solar is more reliable than the grid-supply",
+    "R4": "I have installed solar system in my home, after the electricity tariff increase",
+    "R5": "I am considering installing solar system in my home",
+    "R6": "The initial investment cost of installing solar system is a major challenge for me",
+    "R7": "I installed batteries (battery energy storage system (BESS)) since the new electricity tariff",
+    "R8": "I am considering installing batteries (battery energy storage system (BESS)) in my home",
+    "R9": "The initial investment cost of installing the battery energy storage system is a major challenge for me",
+    "R10": "I am willing to take out loan to purchase and install solar power system in my home"
+  },
+  "notes": {
+    "anonymisation": "The dataset was anonymised prior to deposition. No direct or indirect personal identifiers were collected or retained; geographic information is recorded only at neighbourhood level, and record identifiers are sequential surrogates that cannot be linked to individual respondents.",
+    "PI7": "PI7 does not exist. The Perceived-Impact block comprises PI1-PI6 and PI8-PI11 (10 items); the numbering gap originates in the instrument, not in data loss.",
+    "metering": "The MeteringSystem variable has been removed from this study and is not present in this file, in the codebook, or in any model. Item P6 is retained by design: it measures a consumption-limiting behaviour, and the pre-paid meter appears in its wording only as the mechanism by which that behaviour occurs. P6 is therefore the only remaining reference to metering anywhere in the dataset.",
+    "uncorrected_values": "This file preserves the values as collected. The documented data-entry corrections (C10 = 13 -> 3; HomeRental = 6 -> 3) are applied in code by satisfaction_analysis.clean_data(), not here."
+  }
+}

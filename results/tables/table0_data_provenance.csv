@@ -1,0 +1,41 @@
+column,action,cells_affected,reason
+MeteringSystem,dropped,309,"Project decision: all metering/meterage content removed from the study. Codes 4 and 5 also occurred in the data with no codebook label, and code 2 (Post-Paid) never occurred."
+S1,dropped,7,Support-Instrument block: 302 of 309 respondents (97.7%) gave no response on any S item. Unusable as a construct.
+S2,dropped,7,Support-Instrument block: 302 of 309 respondents (97.7%) gave no response on any S item. Unusable as a construct.
+S3,dropped,7,Support-Instrument block: 302 of 309 respondents (97.7%) gave no response on any S item. Unusable as a construct.
+S4,dropped,7,Support-Instrument block: 302 of 309 respondents (97.7%) gave no response on any S item. Unusable as a construct.
+S5,dropped,7,Support-Instrument block: 302 of 309 respondents (97.7%) gave no response on any S item. Unusable as a construct.
+S6,dropped,7,Support-Instrument block: 302 of 309 respondents (97.7%) gave no response on any S item. Unusable as a construct.
+S7,dropped,7,Support-Instrument block: 302 of 309 respondents (97.7%) gave no response on any S item. Unusable as a construct.
+S8,dropped,7,Support-Instrument block: 302 of 309 respondents (97.7%) gave no response on any S item. Unusable as a construct.
+S9,dropped,7,Support-Instrument block: 302 of 309 respondents (97.7%) gave no response on any S item. Unusable as a construct.
+S10,dropped,7,Support-Instrument block: 302 of 309 respondents (97.7%) gave no response on any S item. Unusable as a construct.
+ConsumersSatisfaction,dropped,0,"SPSS section-header column: 100% empty, carries no data."
+PostRemovalBehavior,dropped,0,"SPSS section-header column: 100% empty, carries no data."
+PercievedImpact,dropped,0,"SPSS section-header column: 100% empty, carries no data."
+RenewableUptake,dropped,0,"SPSS section-header column: 100% empty, carries no data."
+SupportInstrument,dropped,0,"SPSS section-header column: 100% empty, carries no data."
+xx,dropped,9,SPSS layout spacer column: no substantive data.
+xxx,dropped,1,SPSS layout spacer column: no substantive data.
+XXXXX,dropped,4,SPSS layout spacer column: no substantive data.
+XXXXXX,dropped,1,SPSS layout spacer column: no substantive data.
+XXXXXXXXXX,dropped,6,SPSS layout spacer column: no substantive data.
+ConsumerSatisfaction,computed,309,Not present in the source; computed as the mean of its 10 items (C1-C10). Sources that do store this column are passed through unchanged and checked against their items by the validation gate.
+AnovaP,computed,309,Not present in the source; computed as the mean of its 10 items (P1-P10). Sources that do store this column are passed through unchanged and checked against their items by the validation gate.
+AnovaPI,computed,309,"Not present in the source; computed as the mean of its 10 items (PI1-PI6, PI8-PI11). Sources that do store this column are passed through unchanged and checked against their items by the validation gate."
+AnovaR,computed,309,Not present in the source; computed as the mean of its 10 items (R1-R10). Sources that do store this column are passed through unchanged and checked against their items by the validation gate.
+respondent_id,added,309,Sequential surrogate identifier generated from row order. Not derived from any respondent attribute and not linkable to any individual; added so records can be referenced and linked across annual waves.
+wave,added,309,"Survey wave label: 2026, the calendar year of data collection (fieldwork February 2026)."
+HomeRental,revised at source,2,"Differs between the first export (data/raw/data_original.csv) and the final source file: 2 changed value (2 -> 6, 2 -> 3). Entered by the data owner before analysis; the analysis reads the final file."
+P1,revised at source,6,"Differs between the first export (data/raw/data_original.csv) and the final source file: 6 blank in the first export, now a recorded response. Entered by the data owner before analysis; the analysis reads the final file."
+PI1,revised at source,6,"Differs between the first export (data/raw/data_original.csv) and the final source file: 6 blank in the first export, now a recorded response. Entered by the data owner before analysis; the analysis reads the final file."
+R1,revised at source,1,"Differs between the first export (data/raw/data_original.csv) and the final source file: 1 blank in the first export, now a recorded response. Entered by the data owner before analysis; the analysis reads the final file."
+R5,revised at source,39,"Differs between the first export (data/raw/data_original.csv) and the final source file: 24 blank in the first export, now a recorded response; 15 coded 0 (below the 1-5 scale) in the first export, now a recorded response. Entered by the data owner before analysis; the analysis reads the final file."
+R6,revised at source,1,"Differs between the first export (data/raw/data_original.csv) and the final source file: 1 blank in the first export, now a recorded response. Entered by the data owner before analysis; the analysis reads the final file."
+R8,revised at source,45,"Differs between the first export (data/raw/data_original.csv) and the final source file: 26 blank in the first export, now a recorded response; 19 coded 0 (below the 1-5 scale) in the first export, now a recorded response. Entered by the data owner before analysis; the analysis reads the final file."
+R9,revised at source,3,"Differs between the first export (data/raw/data_original.csv) and the final source file: 3 blank in the first export, now a recorded response. Entered by the data owner before analysis; the analysis reads the final file."
+R10,revised at source,2,"Differs between the first export (data/raw/data_original.csv) and the final source file: 2 blank in the first export, now a recorded response. Entered by the data owner before analysis; the analysis reads the final file."
+Persons,value labels amended,2,"Value labels extended: 6 was labelled '6 or more Persons', which is contradicted by the 7 respondents coded 7. Relabelled 6 = '6 Persons' and 7 = '7 or more Persons' so the scale covers every code present. Changes a frozen codebook definition; recorded in the wave log in protocol/PROTOCOL.md."
+EducationLevel,value labels amended,1,"Label 6 renamed from 'None' to 'No formal education'. The literal string 'None' is parsed as a missing value by pandas and most other CSV readers, so the category silently vanished from downstream tables (4 respondents, 1.3%). The rename carries the same meaning and is unambiguous to both readers and software."
+Location,value labels amended,1,"Neighbourhood 6 relabelled from 'Asata' to 'Emene'. Fieldwork was conducted in Emene; the source file carried the wrong neighbourhood name for this code. Confirmed by the data owner. No record changes stratum: Emene is a high-density neighbourhood, as Asata was coded."
+EducationLevel,recoded,4,"Recoded 6 -> 0 so the scale is monotone (0 = no formal education, 1 = SSCE, 2 = OND/NCE, 3 = HND/BSc, 4 = Masters, 5 = PhD). In the source, 'no formal education' was coded 6, above PhD, which inverts the ordering for any model entering education as a score. All six categories are retained; only the numbering changes."

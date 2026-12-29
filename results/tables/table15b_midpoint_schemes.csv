@@ -1,0 +1,4 @@
+midpoint_scheme,closed_bands,income_N100k_or_less,income_N700k_or_more,before_N50k_or_more,after_N80k_or_more
+low,lower edge,100000,1000000,55000,90000
+central,midpoint,75000,850000,65000,100000
+high,upper edge,50000,800000,80000,130000

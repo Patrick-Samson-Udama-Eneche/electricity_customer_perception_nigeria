@@ -1,0 +1,5 @@
+scenario,n_predictors,max_VIF,verdict
+(a) Location + Density,25,1000799917193443.5,rank-deficient / not estimable
+(b) Density only [adopted],20,4.14,pass
+(c) Location only,23,5.95,breaches threshold
+(d) Density + economic variables,22,8.16,breaches threshold

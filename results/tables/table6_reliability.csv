@@ -1,0 +1,5 @@
+construct,n_items,n_cases,cronbach_alpha,lowest_item,lowest_item_total_r,alpha_if_lowest_deleted,scale_improves_without_it
+Consumer satisfaction,10,309,0.829,C9,0.355,0.83,True
+Post-subsidy removal behaviour,10,309,0.688,P2,-0.017,0.709,True
+Perceived impact,10,309,0.81,PI11,0.197,0.815,True
+"Renewable-energy perceptions, intentions and uptake readiness",10,309,0.625,R1,0.05,0.648,True

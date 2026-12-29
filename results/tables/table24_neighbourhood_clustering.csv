@@ -1,0 +1,5 @@
+component,n_neighbourhoods,icc_outcome,icc_ols_residual,icc_random_intercept_ML,icc_random_intercept_REML,n_significant_OLS,n_kept_ML,lost_under_ML,n_kept_REML,lost_under_REML
+Consumer satisfaction,6,0.107,0.007,0.002,0.028,7,7,,6,Density: Medium Density
+Post-subsidy removal behaviour,6,0.131,0.0,0.0,0.0,5,5,,5,
+Perceived impact,6,0.266,0.0,0.0,0.152,7,7,,6,Density: High-Density Layouts
+"Renewable-energy perceptions, intentions and uptake readiness",6,0.01,0.0,0.0,0.0,8,8,,8,

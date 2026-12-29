@@ -1,0 +1,5 @@
+residential_density,n,before_definitely_above_pct,before_upper_bound_pct,before_indeterminate_pct,after_definitely_above_pct,after_upper_bound_pct,after_indeterminate_pct
+Low density,54,7.4,40.7,33.3,50.0,96.3,46.3
+Medium density,42,11.9,52.4,40.5,83.3,100.0,16.7
+High density,213,14.1,76.1,62.0,82.2,100.0,17.8
+All households,309,12.6,66.7,54.0,76.7,99.4,22.7

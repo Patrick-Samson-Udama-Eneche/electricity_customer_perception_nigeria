@@ -1,0 +1,13 @@
+midpoint_scheme,residential_density,n,mean_kWh_month_before,mean_kWh_month_after,mean_kWh_year_after,kWh_per_capita_year,vs_IEA_urban_100,vs_MEM_household_300
+low,Low density,54,505,328,3935,778,above,above
+low,Medium density,42,438,330,3955,782,above,above
+low,High density,213,112,113,1353,267,above,below
+low,All households,309,225,180,2158,426,above,above
+central,Low density,54,594,375,4497,889,above,above
+central,Medium density,42,522,377,4521,893,above,above
+central,High density,213,187,151,1808,357,above,above
+central,All households,309,304,221,2647,523,above,above
+high,Low density,54,697,473,5675,1122,above,above
+high,Medium density,42,616,476,5714,1129,above,above
+high,High density,213,264,193,2318,458,above,above
+high,All households,309,388,281,3366,665,above,above

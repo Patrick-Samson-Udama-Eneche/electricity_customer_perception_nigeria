@@ -1,0 +1,5 @@
+residential_density,median_income_band,median_before_band,min_burden_before_pct,median_after_band,min_burden_after_pct
+Low density,N500-700k,N40-50k,5.7,N80k or more,11.4
+Medium density,N301-500k,N30-40k,6.0,N80k or more,16.0
+High density,N100k or less,N10-20k,10.0,N20-40k,20.0
+All households,N101-200k,N10-20k,5.0,N20-40k,10.0

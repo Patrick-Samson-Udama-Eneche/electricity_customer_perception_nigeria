@@ -1,0 +1,13 @@
+midpoint_scheme,residential_density,n,median_income_band,mean_income_NGN,median_before_band,mean_before_NGN,median_after_band,mean_after_NGN
+low,Low density,54,N500-700k,566889,N40-50k,34353,N80k or more,68704
+low,Medium density,42,N301-500k,355310,N30-40k,29763,N80k or more,69048
+low,High density,213,N100k or less,140845,N10-20k,7630,N20-40k,23616
+low,All households,309,N101-200k,244450,N10-20k,15308,N20-40k,37671
+central,Low density,54,N500-700k,566778,N40-50k,40371,N80k or more,78519
+central,Medium density,42,N301-500k,422893,N30-40k,35477,N80k or more,78929
+central,High density,213,N100k or less,155047,N10-20k,12747,N20-40k,31573
+central,All households,309,N101-200k,263406,N10-20k,20664,N20-40k,46214
+high,Low density,54,N500-700k,600000,N40-50k,47407,N80k or more,99074
+high,Medium density,42,N301-500k,495238,N30-40k,41905,N80k or more,99762
+high,High density,213,N100k or less,170188,N10-20k,17981,N20-40k,40469
+high,All households,309,N101-200k,289482,N10-20k,26375,N20-40k,58770

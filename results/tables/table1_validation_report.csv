@@ -1,0 +1,3 @@
+severity,check,detail,n_cells
+EXPECTED,value outside the 1-5 Likert range,C10: 1 cell(s) coded 13 - corrected by clean_data(),1
+EXPECTED,code with no codebook label,HomeRental: 1 cell(s) coded 6 - corrected by clean_data(),1

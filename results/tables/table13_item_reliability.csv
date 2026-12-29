@@ -1,0 +1,41 @@
+construct,item,wording,mean,sd,corrected_item_total_r,alpha_if_deleted,alpha_scale,improves_if_deleted
+Consumer satisfaction,C1,I am satisfied with the new Band A electricity price,2.029,1.036,0.467,0.819,0.829,False
+Consumer satisfaction,C2,I am satisfied with the electricity supply since the tariff increase,2.414,1.315,0.496,0.816,0.829,False
+Consumer satisfaction,C3,The duration of power supply has increased since the new electricity tariff,2.634,1.314,0.534,0.812,0.829,False
+Consumer satisfaction,C4,I receive up to 20 hours power supply per day,2.472,1.213,0.488,0.816,0.829,False
+Consumer satisfaction,C5,The number of outages per day has reduced since the tariff increase,2.586,1.229,0.606,0.804,0.829,False
+Consumer satisfaction,C6,The outage(s) duration has reduced since the tariff increase,2.595,1.22,0.686,0.796,0.829,False
+Consumer satisfaction,C7,The quality of the electricity supply has improved since the tariff increase,2.485,1.313,0.58,0.807,0.829,False
+Consumer satisfaction,C8,"I am willing to continue paying the electricity tariff, for the electricity company to maintain the current electricity supply we receive",2.068,1.086,0.464,0.819,0.829,False
+Consumer satisfaction,C9,I am willing to pay more to improve electricity supply,3.227,1.284,0.355,0.83,0.829,True
+Consumer satisfaction,C10,The time taken by the electricity distribution company to respond to fault (e.g. transformer breakdown) has improved,2.748,1.182,0.502,0.815,0.829,False
+Post-subsidy removal behaviour,P1,I have replaced energy-consuming appliances with energy-saving appliances,4.146,0.981,0.353,0.665,0.688,False
+Post-subsidy removal behaviour,P2,I am now mindful of buying only energy-saving appliances,4.385,0.775,-0.017,0.709,0.688,True
+Post-subsidy removal behaviour,P3,I have adjusted electrical appliance usage to reduce energy consumption,4.359,0.657,0.282,0.678,0.688,False
+Post-subsidy removal behaviour,P4,I turn off lights when I leave the room,4.369,0.845,0.278,0.676,0.688,False
+Post-subsidy removal behaviour,P5,I unplug electrical and electronic appliances when they are not in use,4.22,0.952,0.34,0.667,0.688,False
+Post-subsidy removal behaviour,P6,I often go many days without electricity because I did not recharge my pre-paid meter,2.88,1.504,0.457,0.641,0.688,False
+Post-subsidy removal behaviour,P7,I make use of rechargeable lighting to reduce my energy consumption,3.081,1.561,0.478,0.636,0.688,False
+Post-subsidy removal behaviour,P8,I have reduced usage of some electrical appliances to reduce energy consumption,3.816,1.085,0.427,0.651,0.688,False
+Post-subsidy removal behaviour,P9,I have completely stopped using some appliances to reduce energy consumption,3.385,1.537,0.535,0.621,0.688,False
+Post-subsidy removal behaviour,P10,I use other electricity sources to meet my household needs since the tariff increase,2.773,1.544,0.307,0.677,0.688,False
+Perceived impact,PI1,I have stopped using grid-electricity supply since the electricity tariff increase,1.706,0.944,0.21,0.816,0.81,True
+Perceived impact,PI2,The tariff increase has impacted negatively on my household disposable income,3.761,1.354,0.435,0.799,0.81,False
+Perceived impact,PI3,"The tariff increase has reduced my affordability for other household necessities such as food, housing, transport",3.301,1.415,0.739,0.761,0.81,False
+Perceived impact,PI4,I forego other household necessities to be able to afford the electricity purchase,3.11,1.466,0.611,0.777,0.81,False
+Perceived impact,PI5,I have reduced my household energy consumption due to the electricity tariff increase,4.071,1.091,0.257,0.814,0.81,True
+Perceived impact,PI6,The intentional reduction in electricity consumption and affordability affects my comfort and general well-being,3.767,1.316,0.568,0.784,0.81,False
+Perceived impact,PI8,I have shifted from using electricity for cooking to using charcoal or firewood.,2.608,1.503,0.555,0.785,0.81,False
+Perceived impact,PI9,I have shifted from using electricity for heating to using charcoal or firewood.,2.605,1.516,0.578,0.782,0.81,False
+Perceived impact,PI10,"Reduced use of electricity due to higher tariff, for lighting impacts my children or wards education (doing homework, reading books, etc.)",3.553,1.405,0.602,0.779,0.81,False
+Perceived impact,PI11,Inability to afford electricity widens the socioeconomic gap between the affluent and the poor,4.44,0.675,0.197,0.815,0.81,True
+"Renewable-energy perceptions, intentions and uptake readiness",R1,"With the new electricity tariff, solar system is more cost-effective.",3.984,1.055,0.05,0.648,0.625,True
+"Renewable-energy perceptions, intentions and uptake readiness",R2,Solar is cheaper than grid-power power supply in the long run,4.029,1.109,0.229,0.613,0.625,False
+"Renewable-energy perceptions, intentions and uptake readiness",R3,Solar is more reliable than the grid-supply,4.042,0.815,0.165,0.622,0.625,False
+"Renewable-energy perceptions, intentions and uptake readiness",R4,"I have installed solar system in my home, after the electricity tariff increase",1.99,1.172,0.297,0.598,0.625,False
+"Renewable-energy perceptions, intentions and uptake readiness",R5,I am considering installing solar system in my home,3.738,1.274,0.353,0.585,0.625,False
+"Renewable-energy perceptions, intentions and uptake readiness",R6,The initial investment cost of installing solar system is a major challenge for me,4.314,0.778,0.214,0.615,0.625,False
+"Renewable-energy perceptions, intentions and uptake readiness",R7,I installed batteries (battery energy storage system (BESS)) since the new electricity tariff,2.239,1.442,0.516,0.534,0.625,False
+"Renewable-energy perceptions, intentions and uptake readiness",R8,I am considering installing batteries (battery energy storage system (BESS)) in my home,3.916,1.153,0.377,0.58,0.625,False
+"Renewable-energy perceptions, intentions and uptake readiness",R9,The initial investment cost of installing the battery energy storage system is a major challenge for me,4.324,0.833,0.148,0.625,0.625,True
+"Renewable-energy perceptions, intentions and uptake readiness",R10,I am willing to take out loan to purchase and install solar power system in my home,3.291,1.398,0.505,0.539,0.625,False
