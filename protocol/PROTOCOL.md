@@ -196,8 +196,10 @@ The code for these comparisons will be added with the second survey.
 ## 6. Release and archive
 
 We publish each survey year as a **new tagged release**, archived by Zenodo under the same
-concept DOI. Papers cite the concept DOI, which always resolves to the newest version,
-while each version stays individually citable.
+concept DOI, [10.5281/zenodo.25754347](https://doi.org/10.5281/zenodo.25754347), which
+always resolves to the newest version. Papers cite the DOI of the version whose results
+they report. Version 1.0.4 is
+[10.5281/zenodo.25754348](https://doi.org/10.5281/zenodo.25754348).
 
 | Survey | Tag | What the archive holds |
 |---|---|---|
@@ -213,7 +215,7 @@ Before tagging, we confirm:
 - [ ] `python src/build_questionnaire.py` re-run if the codebook changed
 - [ ] Notebook re-executed and its parity cell passes
 - [ ] No unresolved `<<PLACEHOLDER>>` tokens (`grep -rn "<<" --include="*.md" --include="*.cff" .`)
-- [ ] `CITATION.cff` version and `date-released` updated
+- [ ] `CITATION.cff` version and `date-released` updated, and the new version DOI added after archiving
 
 ---
 

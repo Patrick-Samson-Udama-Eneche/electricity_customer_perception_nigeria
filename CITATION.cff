@@ -6,7 +6,8 @@
 # integration does not reliably honour it and defaults new records to Software,
 # so we set the type by hand on every published version.
 #
-# The doi field is added once Zenodo has archived the first release.
+# The doi field holds the Zenodo DOI for all versions. The DOI of each version is
+# listed under identifiers.
 
 cff-version: 1.2.0
 message: "If you use this dataset or code, please cite it as below."
@@ -55,6 +56,14 @@ keywords:
 # description and in LICENSE.
 license: CC-BY-4.0
 version: 1.0.4
+doi: 10.5281/zenodo.25754347
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25754347
+    description: All versions (resolves to the latest)
+  - type: doi
+    value: 10.5281/zenodo.25754348
+    description: Version 1.0.4
 date-released: "2026-12-29"
 repository-code: "https://github.com/Patrick-Samson-Udama-Eneche/electricity_customer_perception_nigeria"
 url: "https://github.com/Patrick-Samson-Udama-Eneche/electricity_customer_perception_nigeria"

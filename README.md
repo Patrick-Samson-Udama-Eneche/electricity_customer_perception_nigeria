@@ -1,5 +1,7 @@
 # Electricity Customer Perception in Enugu, Southeast Nigeria
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25754347.svg)](https://doi.org/10.5281/zenodo.25754347)
+
 We analyse household perceptions of the April 2024 Band A electricity tariff
 increase, using a survey of **309 households in six Enugu neighbourhoods**
 (fieldwork February 2026), and every step can be reproduced from this
@@ -340,8 +342,15 @@ results.
 - **Survey year:** 2026 (fieldwork February 2026)
 - **Repository:** <https://github.com/Patrick-Samson-Udama-Eneche/electricity_customer_perception_nigeria>
 
-The DOI is added here when the first release is archived on Zenodo. Until then, cite
-the repository using `CITATION.cff`.
+- **DOI, all versions:** <https://doi.org/10.5281/zenodo.25754347> (resolves to the latest)
+- **DOI, version 1.0.4:** <https://doi.org/10.5281/zenodo.25754348>
+
+To cite the data and code behind the reported results, use the DOI of the version you
+used:
+
+> Eneche, P. S. U., & Okafor, C. C. (2026). *Household perceptions of the 2024 Band A
+> electricity tariff reform in Enugu, Nigeria: survey data and reproducible analysis*
+> (Version 1.0.4) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25754348
 
 ## Licence
 
