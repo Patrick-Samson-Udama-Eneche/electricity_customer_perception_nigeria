@@ -1,4 +1,4 @@
-# Electricity Customer Perception in Enugu, Nigeria
+# Electricity Customer Perception in Enugu, Southeast Nigeria
 
 We analyse household perceptions of the April 2024 Band A electricity tariff
 increase, using a survey of **309 households in six Enugu neighbourhoods**
