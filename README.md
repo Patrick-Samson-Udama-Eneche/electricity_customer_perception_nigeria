@@ -331,7 +331,7 @@ so that the data stay with the exact code version that produced the reported
 results.
 
 - **Authors:**
-  - Patrick Samson Udama Eneche ([ORCID 0000-0002-0505-9677](https://orcid.org/0000-0002-0505-9677)),
+  - Patrick Samson Udama Eneche ([ORCID 0000-0002-0504-9677](https://orcid.org/0000-0002-0504-9677)),
     Faculty of Geo-Information Science and Earth Observation, University of Twente,
     Enschede, The Netherlands
   - Chukwuebuka C. Okafor ([ORCID 0000-0002-7753-4751](https://orcid.org/0000-0002-7753-4751)),

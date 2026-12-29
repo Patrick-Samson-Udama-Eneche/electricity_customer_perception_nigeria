@@ -28,7 +28,7 @@ abstract: >-
 authors:
   - family-names: Eneche
     given-names: Patrick Samson Udama
-    orcid: "https://orcid.org/0000-0002-0505-9677"
+    orcid: "https://orcid.org/0000-0002-0504-9677"
     affiliation: >-
       Faculty of Geo-Information Science and Earth Observation, University of
       Twente, Enschede, The Netherlands
@@ -54,7 +54,7 @@ keywords:
 # record carries one licence field, so the code licence is stated in the record
 # description and in LICENSE.
 license: CC-BY-4.0
-version: 1.0.0
+version: 1.0.4
 date-released: "2026-12-29"
 repository-code: "https://github.com/Patrick-Samson-Udama-Eneche/electricity_customer_perception_nigeria"
 url: "https://github.com/Patrick-Samson-Udama-Eneche/electricity_customer_perception_nigeria"

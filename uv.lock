@@ -287,7 +287,7 @@ wheels = [
 
 [[package]]
 name = "electricity-customer-perception-nigeria"
-version = "1.0.0"
+version = "1.0.4"
 source = { virtual = "." }
 dependencies = [
     { name = "matplotlib" },

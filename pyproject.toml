@@ -1,6 +1,6 @@
 [project]
 name = "electricity-customer-perception-nigeria"
-version = "1.0.0"
+version = "1.0.4"
 description = "Household perceptions of the 2024 Band A electricity tariff reform in Enugu, Nigeria: survey data and reproducible analysis protocol"
 readme = "README.md"
 requires-python = "==3.12.*"

@@ -201,7 +201,7 @@ while each version stays individually citable.
 
 | Survey | Tag | What the archive holds |
 |---|---|---|
-| 2026 | `v1.0.0` | `data/data.csv`, code, `results/` |
+| 2026 | `v1.0.4` | `data/data.csv`, code, `results/` |
 | Next survey (for example 2027) | `v2.0.0` | the CSV of each year, code, results for each year |
 
 We bump the **major** version for a new survey year, the **minor** for a methodological
