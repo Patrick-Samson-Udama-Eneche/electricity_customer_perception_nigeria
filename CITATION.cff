@@ -6,15 +6,15 @@
 # integration does not reliably honour it and defaults new records to Software,
 # so we set the type by hand on every published version.
 #
-# The doi field holds the Zenodo DOI for all versions. The DOI of each version is
-# listed under identifiers.
+# The doi field holds the Zenodo DOI of the version given below. The DOI for all
+# versions is listed under identifiers.
 
 cff-version: 1.2.0
 message: "If you use this dataset or code, please cite it as below."
 type: dataset
 title: >-
   Household perceptions of the 2024 Band A electricity tariff reform in
-  Enugu, Nigeria: survey data and reproducible analysis
+  Enugu, Southeast Nigeria: survey data and analytical script
 abstract: >-
   Survey data and a fully reproducible analysis pipeline measuring household
   responses to Nigeria's April 2024 Band A electricity tariff reform across six
@@ -56,7 +56,7 @@ keywords:
 # description and in LICENSE.
 license: CC-BY-4.0
 version: 1.0.4
-doi: 10.5281/zenodo.25754347
+doi: 10.5281/zenodo.25754348
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25754347

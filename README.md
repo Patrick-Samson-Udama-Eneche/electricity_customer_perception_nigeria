@@ -349,8 +349,8 @@ To cite the data and code behind the reported results, use the DOI of the versio
 used:
 
 > Eneche, P. S. U., & Okafor, C. C. (2026). *Household perceptions of the 2024 Band A
-> electricity tariff reform in Enugu, Nigeria: survey data and reproducible analysis*
-> (Version 1.0.4) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25754348
+> electricity tariff reform in Enugu, Southeast Nigeria: survey data and analytical
+> script* (Version v1.0.4) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25754348
 
 ## Licence
 
