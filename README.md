@@ -44,6 +44,16 @@ waves and located by area and household type.
 
 ## Reproduce
 
+### Get the files
+
+```bash
+git clone https://github.com/Patrick-Samson-Udama-Eneche/electricity_customer_perception_nigeria.git
+cd electricity_customer_perception_nigeria
+```
+
+Without Git, use **Code > Download ZIP** on the repository page and open a terminal in
+the extracted folder. Then follow one of the routes below.
+
 ### Recommended route: `uv`
 
 `uv.lock` pins every package, including indirect dependencies, with hashes:
