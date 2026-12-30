@@ -187,22 +187,18 @@ affected columns and cell counts (see below).
 
 We keep the `.sav` for provenance. SPSS is not needed to reproduce the results.
 
-### Where the supplementary tables come from
+### Which files are main text and which are supplementary
 
-| Manuscript | File in `results/tables/` |
+**[`results/README.md`](results/README.md) lists every table and figure of the
+article with its file.** File numbers follow the order of the analysis, not the
+numbering in the article. In short:
+
+| Article | Files |
 |---|---|
-| Table S1: data provenance | `table0_data_provenance.csv` |
-| Tables S2a–S2d: coefficients | `table8_coefficients_*.csv` |
-| Table S3: validation report | `table1_validation_report.csv` |
-| Table S15: income and expenditure, three band schemes | `table14_income_expenditure.csv`, with band values in `table15b_midpoint_schemes.csv` |
-| Table S16: electricity burden, three band schemes | `table15_electricity_burden.csv` |
-| Table S17: threshold bounds | `table16_threshold_bounds.csv` |
-| Table S18: threshold sensitivity | `table17_threshold_sensitivity.csv` |
-| Table S19: implied consumption, three band schemes | `table18_implied_consumption.csv` |
-| Table S21: service-delivery sub-scale | `table22_subscale_reliability.csv` |
-| Table S22: renewable-energy index: R6/R9 reversed, and facet models | `table23_renewable_index_sensitivity.csv` |
-| Table S23: neighbourhood clustering | `table24_neighbourhood_clustering.csv` |
-| Table S24: coefficients with a neighbourhood random intercept | `table25_random_intercept_coefficients.csv` |
+| Main-text figures (Figs. 1–5) | `fig4`, `fig2`, `fig3`, `fig6`, `fig8` |
+| Main-text tables (Tables 3–6) | `table21`, `table9`, `table6`, `table20` |
+| Supplementary figures (Figs. S1–S3) | `fig1`, `fig5`, `fig7` |
+| Supplementary tables (Tables S1–S24) | see the full list |
 
 ---
 
